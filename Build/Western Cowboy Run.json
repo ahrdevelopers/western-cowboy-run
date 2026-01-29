@@ -1,0 +1,16 @@
+{
+"companyName": "Funny Games",
+"productName": "Western Cowboy Run",
+"productVersion": "1.0",
+"dataUrl": "Western Cowboy Run.data.unityweb",
+"wasmCodeUrl": "Western Cowboy Run.wasm.code.unityweb",
+"wasmFrameworkUrl": "Western Cowboy Run.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.2.9f1"
+}
